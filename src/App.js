@@ -24,10 +24,10 @@ class App extends Component {
 
   render() {
     return (
-      <div style={{ padding: '20px', fontFamily: 'Arial, sans-serif' }}>
-        <h2>Listado de Artículos</h2>
-        <table border="1" cellPadding="8" cellSpacing="0">
-          <thead>
+      <div className="container mt-5">
+        <h2 className="mb-4">Listado de Artículos</h2>
+        <table className="table table-striped table-bordered">
+          <thead className="table-dark">
             <tr>
               <th>Código</th>
               <th>Descripción</th>
@@ -42,7 +42,7 @@ class App extends Component {
                 <td>{elemento.descripcion}</td>
                 <td>{elemento.precio}</td>
                 <td>
-                  <button onClick={() => this.borrar(elemento.codigo)}>Borrar</button>
+                  <button className="btn btn-danger btn-sm" onClick={() => this.borrar(elemento.codigo)}>Borrar</button>
                 </td>
               </tr>
             ))}
