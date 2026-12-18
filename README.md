@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# Laboratorio 9 - Desarrollo de Aplicaciones Web con ReactJS
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Información del curso
+- **Curso:** Desarrollo de Aplicaciones Web
+- **Tema:** ReactJS
+- **Estudiante:** Hector Manrique Morante
+- **Institución:** Tecsup
+- **Laboratorio:** 09
 
-## Available Scripts
+## Descripción del proyecto
 
-In the project directory, you can run:
+Este proyecto corresponde al **Laboratorio 9** de la asignatura Desarrollo de Aplicaciones Web. Consiste en la creación de una aplicación en **ReactJS** que muestra una tabla de artículos con la posibilidad de eliminar registros dinámicamente, utilizando el entorno de desarrollo basado en Node.js y Create React App.
 
-### `npm start`
+Además, como **tarea adicional (proyecto integrador)**, se implementó **Bootstrap 5** para mejorar el diseño visual de las tablas y botones.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Funcionalidades implementadas
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+1. **Entorno de desarrollo configurado**
+   - Instalación de Node.js (versión LTS)
+   - Instalación global de `create-react-app`
+   - Creación del proyecto con `create-react-app lab09`
 
-### `npm test`
+2. **Componente principal `App.js`**
+   - Componente de clase con `constructor` y manejo de estado (`this.state`)
+   - Arreglo de datos de artículos con campos: `codigo`, `descripcion`, `precio`
+   - Renderizado de una tabla dinámica usando `.map()` y la propiedad `key`
+   - Función `borrar(cod)` para eliminar un artículo del estado mediante `filter` y `setState`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+3. **Diseño con Bootstrap 5 (Tarea adicional)**
+   - Instalación de `bootstrap` mediante npm
+   - Importación del CSS de Bootstrap en `src/index.js`
+   - Clases aplicadas:
+     - `container mt-5`: contenedor centrado con margen superior
+     - `table table-striped table-bordered`: tabla con filas alternadas y bordes
+     - `table-dark`: encabezado de tabla con fondo oscuro
+     - `btn btn-danger btn-sm`: botón de eliminar en color rojo, tamaño pequeño
 
-### `npm run build`
+## Estructura del proyecto
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+lab09/
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.js          # Componente principal con tabla y función borrar
+│   ├── index.js        # Punto de entrada, importa Bootstrap CSS
+│   ├── App.css         # Estilos adicionales
+│   ├── index.css       # Estilos base
+│   ├── logo.svg
+│   ├── reportWebVitals.js
+│   └── setupTests.js
+├── .gitignore          # Archivos ignorados por Git (protege claves y entorno)
+├── package.json        # Dependencias del proyecto (incluye bootstrap)
+└── README.md           # Este archivo
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Cómo ejecutar el proyecto
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clona este repositorio o descarga el código.
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+3. Inicia el servidor de desarrollo:
+   ```bash
+   npm start
+   ```
+4. Abre el navegador en:
+   ```
+   http://localhost:3000
+   ```
 
-### `npm run eject`
+## Tecnologías utilizadas
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- **ReactJS** (vía Create React App)
+- **JavaScript (ES6+)**
+- **Bootstrap 5** (diseño de la tabla)
+- **Node.js** y **npm**
+- **Git** (control de versiones)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Criterios de evaluación cubiertos
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Instalación y configuración del entorno Node.js/npm
+- Creación correcta del proyecto React
+- Estructura de carpetas del proyecto React
+- Ejecución del servidor de desarrollo
+- Tarea adicional: modificación del componente App (implementación de Bootstrap)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Notas importantes
 
-## Learn More
+- El archivo `.gitignore` está configurado para evitar subir archivos sensibles como claves privadas (`.pem`, `.key`, `*.id_rsa`), variables de entorno (`.env`, `*.env`) y carpetas de dependencias (`node_modules`).
+- Para subir este repositorio a GitHub, se utilizó un repositorio vacío sin README, sin .gitignore y sin licencia inicial.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Desarrollado como parte del Laboratorio 9 de Desarrollo de Aplicaciones Web - ReactJS (Tecsup).**
