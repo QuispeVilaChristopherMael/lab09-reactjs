@@ -1,11 +1,5 @@
 # Laboratorio 9 - Desarrollo de Aplicaciones Web con ReactJS
 
-## Información del curso
-- **Curso:** Desarrollo de Aplicaciones Web
-- **Tema:** ReactJS
-- **Estudiante:** Hector Manrique Morante
-- **Institución:** Tecsup
-- **Laboratorio:** 09
 
 ## Descripción del proyecto
 
@@ -86,11 +80,5 @@ lab09/
 - Ejecución del servidor de desarrollo
 - Tarea adicional: modificación del componente App (implementación de Bootstrap)
 
-## Notas importantes
-
-- El archivo `.gitignore` está configurado para evitar subir archivos sensibles como claves privadas (`.pem`, `.key`, `*.id_rsa`), variables de entorno (`.env`, `*.env`) y carpetas de dependencias (`node_modules`).
-- Para subir este repositorio a GitHub, se utilizó un repositorio vacío sin README, sin .gitignore y sin licencia inicial.
-
----
 
 **Desarrollado como parte del Laboratorio 9 de Desarrollo de Aplicaciones Web - ReactJS (Tecsup).**
